@@ -1,4 +1,4 @@
-const CACHE = "steve-v287";
+const CACHE = "steve-v288";
 const ASSETS = ["./", "./index.html", "./fiches.js", "./entrainement.js", "./dscg.js", "./signaux.js", "./mots.js", "./notions.js", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./icon-masque-512.png", "./icon-180.png", "./archivo.woff"];
 /* moins pressés : l'appli s'installe sans eux, ils arrivent juste après */
 const APRES = ["./amf.js", "./amf_cours.js"];
